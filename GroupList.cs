@@ -1,6 +1,6 @@
 using System.Data;
 
-namespace Todo1
+namespace Todo
 {
     public class GroupList
     {
